@@ -80,12 +80,16 @@ body {
 
 @media screen and (max-width: 426px) {
     .sudoku__grid {
-        width: 360px;
-        height: 360px;
+        width: 270px;
+        height: 270px;
     }
 
     .cell {
-        width: 40px;
-        height: 40px;
+        width: 30px;
+        height: 30px;
+    }
+
+    .cell__input {
+        font-size: 18px;
     }
 }
