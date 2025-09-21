@@ -1,5 +1,5 @@
 let board = Array.from({ length: 9 }, (_, rowIndex) => 
-    rowIndex === 0 ? [1, 2, 3, 4, 5, 6, 7, 8, 9] : Array(9).fill(0)
+    rowIndex === 0 ? shuffleArray([1, 2, 3, 4, 5, 6, 7, 8, 9]) : Array(9).fill(0)
 );
 
 // Function to check if placing num at board[row][col] is valid
